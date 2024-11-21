@@ -146,25 +146,3 @@ Regulatory Bodies: The financial risk for regulatory bodies is rather low, as th
 
 Investors: Investors have a medium financial risk since enhancing transparency may delay the deployment of products or require further resources to develop compliance. Privacy risk is considered low since investors are affected indirectly but may also suffer reputational damage if an AI system fails in its operation to maintain sensitive information during explanation processes. The conflict of interest risk is high, especially when investors urge rapid deployment, sacrificing comprehensive steps for transparency that may cause ethical and operational problems. The risk of violation of rights is low, but an inadequate investment in transparency can destroy the credibility of the AI system, resulting in legal consequences that hurt long-term profitability.
 
-Risk Table for OKR 4
-
-Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights Risk
--- | -- | -- | -- | --
-Patients | Low | High | Low | High
-Doctors | Low | Low | Low | Low
-Hospitals | Medium | Medium | Medium | Medium
-Regulatory Bodies | Low | Medium | Low | Medium
-Investors | Medium | Low | Low | Low
-
-Explanation of Risks:
-
-Patients: The financial risk is medium because reducing biases increases the development and deployment costs for AI systems, resulting in higher healthcare costs. The privacy risk is medium; in general, most bias-reduction techniques require processing a large quantity of sensitive data, thereby increasing vulnerability. Because such patients might perceive that their data is used or portrayed in a one-sided way in an attempt to reduce bias, the risk regarding conflict of interest will be high. Since uncaught biases can result in unequal treatment and compromised quality of care- or even outright discrimination-the violation of rights risk is high.
-
-Doctors: The financial risk is low because usually, all costs linked to the mitigation of bias are dominated either by healthcare institutions or system developers, not individual practitioners. The privacy risk is medium because doctors need to interact with sensitive patient data used for refining algorithms, which raises the potential for data mishandling. A moderate conflict of interest risk exists if doctors perceive that measures designed to reduce bias undermine their clinical autonomy or foist added administrative burdens upon them. If safeguards are implemented effectively, then the violation of rights risk is low because they have been developed to augment equitable treatment, in accordance with the ethical duty of care.
-
-Hospitals: Financial risk is high, as robust bias safeguards may require substantial investments in algorithm retraining, software updates, and adaptation to rapidly changing regulations. The level of privacy risk is medium because diverse data from patient datasets must be aggregated and analyzed to identify and reduce biases, with multiple opportunities for data misuse or breaches. This would be a high risk if the conflict of interest arises from giving more priority to cost savings or operational efficiency over strategies to reduce bias effectively, which could harm their reputation and patient trust. The violation of rights risk is high, in that biased algorithms can lead to unequal access to care or suboptimal outcomes for certain demographics of patients, thus exposing hospitals to ethical and legal liabilities.
-
-Regulatory Bodies: The financial risk for regulatory bodies is low because their function is to stipulate and monitor the bias safeguards without bearing the costs themselves. The privacy risk is medium, as auditing and evaluation by regulatory bodies might require access to sensitive information, which must be handled with extreme care to avoid data breaches. Medium risk of conflict of interest would arise if the regulators had to balance enforcement of rigorous bias-reduction measures with accommodating industry constraints related to timelines and costs. The violation of rights risk is high, with failure to enforce adequate safeguards likely to perpetuate systemic inequities, thus slowly undermining public trust and eroding healthcare AI system credibility.
-
-Investors: The financial risk here is medium because bias-reduction safeguards can either delay the deployment of AI systems or require considerable resource allocation. This could be to the detriment of short-term profitability. They also run a low privacy risk since they do not directly interact with sensitive information, although reputational risks may arise in case of breaches in the AI systems they invest in. Under conditions of high conflict of interest, investors may swiftly commercialize before implementing comprehensive bias mitigation, resulting in ethical lapses and long-term financial and reputational damage. The risk of violation of rights is medium because poor investment in biased safeguards may result in a public backlash against the AI system, lawsuits, and loss of market trust in general.
-
