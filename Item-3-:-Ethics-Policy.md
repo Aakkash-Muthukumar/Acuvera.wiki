@@ -18,17 +18,17 @@ AcuVera is committed to responsible innovation and balances technology advanceme
 
 # B. Board
 ## 1. Dr. Timnit Gebru
-Bio: Dr. Gebru is a renowned computer scientist and former co-lead of Google's Ethical AI team [5]. She has contributed to seminal pieces on algorithmic bias and the societal consequences of artificial intelligence. Her work centers around questions of AI ethics, inclusivity, and transparency.
+Bio: Dr. Gebru is a renowned computer scientist and former co-lead of Google's Ethical AI team [6]. She has contributed to seminal pieces on algorithmic bias and the societal consequences of artificial intelligence. Her work centers around questions of AI ethics, inclusivity, and transparency.
 
 Why Chosen: Dr. Gebru's work to identify and mitigate algorithmic bias perfectly complements the core values of Acuvera in delivery through fair and equitable healthcare outcomes. Her vast experience in AI ethics will continue to keep our platform at the edge regarding accountability and inclusion.
 
 ## 2. Dr. Fei-Fei Li
-Bio: Dr. Li is currently a professor at Stanford University and the codirector of the Stanford Human-Centered AI Institute. She is a leading voice in AI research, particularly in the areas of machine learning, computer vision, and the ethical applications of AI [4].
+Bio: Dr. Li is currently a professor at Stanford University and the codirector of the Stanford Human-Centered AI Institute. She is a leading voice in AI research, particularly in the areas of machine learning, computer vision, and the ethical applications of AI [5].
 
 Why Chosen: Dr. Li’s emphasis on human-centered AI resonates deeply with Acuvera’s mission to create patient-first technology. Her insights will guide our efforts to ensure that AI augments human decision-making without overshadowing the human touch in healthcare.
 
 ## 3. Bruce Schneier
-Bio: Bruce Schneier is an internationally renowned cybersecurity expert, author, and fellow at the Berkman Klein Center for Internet & Society at Harvard University. He has authored numerous influential books on the subjects of data security and leads the charge to advocate for ethical practices in technology [3].
+Bio: Bruce Schneier is an internationally renowned cybersecurity expert, author, and fellow at the Berkman Klein Center for Internet & Society at Harvard University. He has authored numerous influential books on the subjects of data security and leads the charge to advocate for ethical practices in technology [4].
 
 Why Chosen: Because Acuvera will handle sensitive information concerning patients, Schneier's expertise in data security and privacy will be of utmost importance. His contribution will add to the constant enhancement in securing patients' information and earning trust through strong security measures.
 
