@@ -74,7 +74,7 @@ By the end of the second year, it is expected that diagnostic time will be reduc
 
 ### C.2 Metrics 
 
-Success metrics will be measured by the average time taken to diagnose pre- and post-AI implementation, targeting a 30% reduction. Adoption rates will be tracked by some form of user registration and interaction data on the platform while having at least 20% of the healthcare providers in the pilot hospitals use the AI dashboard consistently. Feedback from surveys will measure user satisfaction based on a goal of an average rating of 8 out of 10 for ease of use and efficiency.
+Success metrics will be measured by the average time taken to diagnose pre- and post-AI implementation, targeting a 30% reduction. Adoption rates will be tracked by some form of user registration and interaction data on the platform while having at least 20% of the healthcare providers in the pilot hospitals use the AI dashboard consistently. Feedback from surveys will measure user satisfaction based on a goal of an average rating of 8 out of 10 for ease of use and efficiency [2].
 
 ### C.3: Ethical Impacts/Issues
 
