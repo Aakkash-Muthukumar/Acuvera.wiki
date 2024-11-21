@@ -10,7 +10,7 @@ The key mission of Acuvera is the reinvention of healthcare diagnostics by seaml
 
 ## B.2. Idea Origination:
 
-The idea for Acuvera actually emanated from a class observation in one graduate course on AI and healthcare systems. Inefficiencies of the prevailing methods of diagnosis were discussed during the class interactions, further linking to personal experiences of delays in diagnosis. Further inspiration came from internships in healthcare technology companies where the potential of AI to analyze massive datasets with precision became apparent. The need for such a platform also came from the scrutiny of public health statistics, which showed significant disparities in healthcare outcomes because of diagnostic delays and human error. It is at this convergence of academic insight, professional exposure, and a felt societal need that Acuvera took root.
+Acuvera's idea came from a project in my CS230 class, in which we explored applications of AI in different fields. While working on this class project, I saw the potential impact AI could have on inefficient diagnosis in healthcare. This had stuck with me since my long-cherished dream of entering the medical field to make a difference in patient outcomes. The inspiration from academic research, and the curiosity of how AI algorithms can analyze large datasets with specificity, drove me to imagine a platform which could cut down diagnostic delays and human error, therefore cutting out disparities in healthcare outcomes. Such an academic inspiration combined with a personal passion for health was the starting point of Acuvera.
 
 ## B.3. Purpose/Values/Mission:
 
